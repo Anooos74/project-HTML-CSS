@@ -4,8 +4,6 @@
     box-sizing: border-box;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
-
-
 .header{
     position: relative;
     width: 100%;
@@ -15,16 +13,12 @@
     background: rgba(15,15,35,0.25);
     backdrop-filter: blur(8px);
     padding-left:24px ;
-    z-index: 1000;
-    
-    
+    z-index: 1000;   
 }
  .list li a {
     position: relative;
     padding-bottom: 5px; 
  }
-
-
 .list li a::after {
     content: "";
     position: absolute;
@@ -36,21 +30,12 @@
     transition: 0.2s;
     border-radius: 5px; 
 }
-
-
 .list li a:hover::after {
-    width: 100%;
-    
+    width: 100%;  
 }
-
-
-
 .dropdown{
     position: relative;
 }
-
-
-
 .dropdown-menu {
     position: absolute;
     top: 25px;
@@ -63,11 +48,8 @@
     box-shadow: 0 4px 10px rgba(0,0,0,0.4);
     z-index: 999999;
     transition: 2s;
-
 }
-
-.dropdown-menu li a {
-    
+.dropdown-menu li a {   
     padding-top: 10px;
     padding-bottom: 10px;
     padding-right: 30px;
@@ -76,42 +58,23 @@
     transition: 0.2s;
     text-decoration: none;
 }
-
-
 .dropdown:hover .dropdown-menu {
-    display: block;
-    
+    display: block;   
 }
-
-
-
-
-
-
-
-
-
-
-
 .list{
     float: right;
-    margin:7.5px 35px; 
-    
+    margin:7.5px 35px;   
 }
-
 .list li {
     list-style: none;
     float: right;
     margin:10px 15px; 
-    display:inline-block;
-    
+    display:inline-block;   
 }
 .list li a{
      text-decoration: none;
      color: white;
-     cursor: pointer;
-     
-     
+     cursor: pointer;    
 }
 input{
     position: absolute;
@@ -121,15 +84,12 @@ input{
     width: 245px;
     border-radius: 18px;
     height: 32px;
-
 }
-
 .fa-solid {
     float: left;
     margin-top: 15px;
     margin-bottom: 15px;
-    font-size: 22px;
-    
+    font-size: 22px;    
 }
 .fa-magnifying-glass{
     position: absolute;
@@ -137,10 +97,7 @@ input{
     font-size: 15px;
     margin-top:20px ;
     color: #333;
-
 }
-
-
 
 .home{
     width: 100%;
@@ -149,7 +106,6 @@ input{
     background-repeat: no-repeat;
     background-size: cover;
     position: relative;
-
 }
 .home .home-overlay{
     position: absolute;
@@ -158,7 +114,6 @@ input{
     top: 0;
     left: 0;
     background-color:rgba(0,0,0, 0.5);
-
 }
  .home .home-overlay .home-content{
     width: 70%;
@@ -168,20 +123,17 @@ input{
     transform:translate(-50%,-50%);
     text-align: center;
     color: #fff;
-
 }
 
  .home .home-overlay .home-content h1{
     text-transform: uppercase;
-    font-size: 61px;
-    
- }
+    font-size: 61px;   
+}
  .home .home-overlay .home-content p{
     text-transform: capitalize;
     margin: 20px 0;
     letter-spacing: 2px;
-
- }
+}
  .home .home-overlay .home-content button{
     width: 130px;
     padding: 15px 0;
@@ -190,7 +142,6 @@ input{
     font-size: 17px;
     text-transform: capitalize;   
  }
-
  .home .home-overlay .home-content .home-btn2{
      background-color: #3D38FF;
      margin-left: 8px;
@@ -200,24 +151,16 @@ input{
     background: #FFFFFF;
     color: #000428;
     border: 2px solid #FFFFFF;
-
  }
   .home .home-overlay .home-content .home-btn2:hover{
     background: #2A25D8;
     color: #FFFFFF;
-    
-
   }
-
    .home .home-overlay .home-content .home-btn1:hover{
     background: transparent;
     color: #FFFFFF;
     border: 2px solid #FFFFFF;
-
    }
-
-
-
 
 .fully{
     width: 100%;
@@ -225,8 +168,7 @@ input{
     background-color: #071423;
     text-align: center;
     padding-top: 90px;
-     box-shadow: 0 -20px 40px rgba(0, 0, 0, 0.4) inset;
-    
+     box-shadow: 0 -20px 40px rgba(0, 0, 0, 0.4) inset;  
 }
 .fully .fully-title{
     color: #FFFFFF;
@@ -244,8 +186,7 @@ input{
 }
 .fully .fully-content{
     width: 80%;
-    position: relative;
-    
+    position: relative;  
     margin: auto;
     overflow: auto;
 }
@@ -257,9 +198,7 @@ input{
      border: 1px solid rgba(255, 255, 255, 0.08);
     background-color:rgba(255, 255, 255, 0.04);
      border-radius: 15px;
-     z-index: 1;
-    
-    
+     z-index: 1;   
 }
 .fully .fully-content .fully-d2{
     margin: 0 5%;
@@ -277,8 +216,7 @@ input{
     position: absolute;
     font-size: 30px;
     margin-left: -15px;
-    color: #3b82f6; 
-    
+    color: #3b82f6;     
 }
 .fully .fully-content .fully-com h2{
     margin-top: 60px;
@@ -290,18 +228,14 @@ input{
 .fully .fully-content .fully-com button{
      color: white;
     border: none;
-     background-color:rgba(255, 255, 255, 0.04); 
-    
+     background-color:rgba(255, 255, 255, 0.04);    
 }
 .fully .fully-content .parent{
     width: 100%;
      margin: auto;
     overflow: auto;
     position: relative;
-
 }
-
-
 .fully .fully-content .parent .fully-com::after{
     position: absolute;
     content: ' ';
@@ -314,33 +248,25 @@ input{
     border-radius:15px ; 
     transition: 0.4s;
     z-index: -1;
-
 }
 .fully .fully-content .parent .fully-com:hover::after{
     width: 100%;
     height: 100%;
-    visibility: visible;
-    
+    visibility: visible;   
 }
-
 .fully .fully-content .parent .fully-com:hover h2{
     color: black;
 }
 .fully .fully-content .parent .fully-com:hover button{
-    /* background-color: #FFFFFF33; */
     background-color: #fff;
     color: black;
     border-radius: 6px;
-    padding: 5px 5px;
-   
+    padding: 5px 5px; 
 }
-
-
 
 .projects{
     width: 100%;
     height: 100vh;
-    /* background-color:#E7EAF8; */
     background-color: #F9FAFF;
     text-align: center;
     padding-top: 40px;
@@ -368,14 +294,12 @@ input{
     height: 250px;
     margin: auto;
     margin-bottom: 35px;
-
 }
 .project-content-bottom{
     overflow: auto;
     margin: auto;
     width: 80%;
     height: 250px;
-
 }
 .project-content{
     border-radius: 10px;
@@ -385,15 +309,11 @@ input{
     float: left;
     width: 31%;
     height: 250px;
-    
-
 }
 .project-content:hover{
     border-radius: 10px;
     box-shadow: 0px 4px 18px rgba(0,0,0,0.08);
-
 }
-
 .p1{
     background-image: url(../image/Screenshot\ 2025-12-08\ 202517\ 1.png);
     background-repeat: no-repeat;
@@ -408,27 +328,23 @@ input{
 .p3{
     background-image: url(../image/Screenshot\ 2025-12-08\ 203357\ 3.png);
     background-repeat: no-repeat;
-    background-size: cover;
-    
+    background-size: cover;  
 }
 .p4{
     background-image: url(../image/GenAI\ in\ Banking\ 4.jpeg);
     background-repeat: no-repeat;
-    background-size: cover;
-  
+    background-size: cover; 
 }
 .p5{
     background-image: url(../image/Data\ Analytics\ With\ AI\ -\ EasyCourses\ 5.jpeg);
     background-repeat: no-repeat;
     background-size: cover;
-    margin: 0 3.5%;
-   
+    margin: 0 3.5%;  
 }
 .p6{
     background-image: url(../image/6.jpeg);
     background-repeat: no-repeat;
-    background-size: cover;
-   
+    background-size: cover;  
 }
 .project-content-overlay{
     position: relative;
@@ -455,8 +371,7 @@ input{
     margin-top: 35;
     padding-top: 10px;
 }
-.project-content-overlay-top h3{
-    
+.project-content-overlay-top h3{ 
     color: #ffffff;
     text-transform: uppercase;
     font-size: 22px;
@@ -470,7 +385,6 @@ input{
     text-transform: capitalize;
     letter-spacing: 1px;
     font-size: medium;
-
 }
 .project-content-overlay-bottom{
     position: absolute;
@@ -491,13 +405,10 @@ input{
     font-size: larger;
     border-radius: 8px;
     transition: 0.1s;
-
 }
 .project-content-overlay-bottom .fa-heart{
     margin-right: 4px;
 }
-
-
 
 .offer{
     width: 100%;
@@ -530,7 +441,6 @@ input{
     position: relative;
     overflow: hidden;
     width: 80%;
-    /* overflow: auto; */
     height: 250px;
     margin: auto;
     margin-bottom: -10px;
@@ -538,7 +448,6 @@ input{
 .offer-content-bottom{
     position: relative;
      width: 80%;
-    /* overflow: auto; */
     height: 250px;
     margin: auto;  
 }
@@ -551,7 +460,6 @@ input{
     height: 200px;
     border-radius: 10px;
     float: left;
-    /* overflow: hidden; */
     padding: 20px 10px;
     border-radius: 15px;
 }
@@ -583,7 +491,6 @@ input{
 .offer-content-com-title h3{
     font-size: 185%;
     color: #e2e8f0;
-
 }
 .offer-content-com-title p{
     margin-top: 15px;
@@ -605,7 +512,6 @@ input{
 .offer-content-com .title-d5{
     margin-left: -12px;
 }
-
 .offer-content-com::before {
     content: '';
     position: absolute;
@@ -617,8 +523,7 @@ input{
     border-radius: 15px;
     visibility: hidden;
     transition: 0.4s;
-    z-index: 0;
-    
+    z-index: 0;   
 }
 .offer-content-com:hover::before {
     visibility:visible;
@@ -627,16 +532,12 @@ input{
     background-color: rgba(59, 130, 246, 0.10);
     border: 1px solid  #3b82f6;   
 }
-
 .offer-content-com-title:hover h3{
-    color: #ffffff;
-    
+    color: #ffffff;   
 }
 .offer-content-com-title:hover p{
-    color: #cbd5e1;
-    
+    color: #cbd5e1;   
 }
-
 
 .us{
     width: 100%;
@@ -690,7 +591,6 @@ input{
     color:#6F6F7A;
     margin-left: 21px;
 }
-
 .us-parent-img{
      float: left;
     width: 28.5%;
@@ -721,8 +621,7 @@ input{
     height: 16px;
     border-radius: 8px;
     background-color:#9CA3AF;
-    float: left;
-    
+    float: left;  
 }
 .us-parent-img-bottom-auto .c1{
     background-color:#7C6CF5;
@@ -736,8 +635,6 @@ input{
 .us-parent-img-bottom-auto .c3:hover{
      background-color:#7C6CF5;
 }
-
-
 
 .container{
     width: 100%;
@@ -755,7 +652,6 @@ input{
     height: 50vh;
     background-color:gray;
     border: 1px solid rgba(111, 99, 255, 0.25);
-  
 }
 .overlay-state{
     position: absolute;
@@ -782,7 +678,6 @@ input{
     float: left;
     text-align: center;
     padding: 10px 30px;
-
 }
 .state-parent .d2{
     margin-left: 5%;
@@ -794,8 +689,6 @@ input{
 .icon{
    position: absolute;
    left: 93px;
-   
-
 }
 .icon .fa-solid{
     font-size: 250%;
@@ -824,23 +717,19 @@ input{
 }
 .state-com-title p{
     font-size: 100%;
-     color: #FFFFFF;
-   
+     color: #FFFFFF;  
 }
-
 
 .table{
     width: 100%;
     height: 90vh;
     background-color:  #F9FAFF;
-    /* background-color: #F6F8FC; */
     text-align: center;
 }
 .table h2{
     color: #0F172A;
     font-size: 38px;
     text-transform: capitalize;
-
 }
 .table-underline{
      width: 85px;
@@ -876,7 +765,6 @@ input{
 }
 .table-content p{
     font-size: 105%;
-    /* color: #475569; */
     color: #1E293B;
 }
 .table-content-com .table-content-com-circle{
@@ -889,7 +777,6 @@ input{
     padding: 15px 0;
    margin-top: 20px;
    margin-bottom: 20px;
-
 }
 .table-content-com-circle .p{
     font-size: 33px;
@@ -899,7 +786,6 @@ input{
 .table-content-com-circle-p1 .d{
     color: #64748B;
 }
-
 .table-content-com .com{
     margin-bottom: 20px;
     color: #475569;
@@ -955,9 +841,6 @@ input{
     border: 1px solid #4338CA;
 }
 
-
-
-
 .jop{
     width: 100%;
     height: 50vh;
@@ -977,12 +860,10 @@ input{
     float: left;
     width: 47.5%;
     height: 30vh;
-
 }
 .jop-d2{
     margin-left: 5%;
 }
-
  .jop-com-circle{
     float: left;
     width: 130px;
@@ -1006,8 +887,7 @@ input{
     margin-top: 30px;
     margin-bottom: 40px;
     float: left;
-    width: 300px;
-    
+    width: 300px;   
 } 
  .jop-com-content h2{
     margin-bottom: 15px;
@@ -1023,7 +903,6 @@ input{
     word-spacing: 1px;
     letter-spacing: 0.5px;
  }
-
 
  .team{
     width: 100%;
@@ -1101,7 +980,6 @@ input{
 .team-info:hover h3{
     color:#5a63e6;
 }
-
 .team-info p{
     margin-top: 15px;
     color: #7c85ff;
@@ -1125,7 +1003,6 @@ input{
       visibility:visible; 
      opacity: 1; 
 }
-
 .team-item-img-overlay a{
     display: block;
     margin-left: auto;
@@ -1158,12 +1035,7 @@ input{
     height: 100%;
     visibility: visible;
     border: #7c85ff;
-
 } 
-
-
-
-
 
 .insight{
     width: 100%;
@@ -1176,7 +1048,6 @@ input{
     color: #0F172A;
     font-size: 38px;
     text-transform: capitalize;
-
 }
 .insight-underline{
      width: 85px;
@@ -1217,7 +1088,6 @@ input{
     margin: auto;
     z-index: 100;
     border-radius: 12px;
-
 }
 .img4{
      background-image: url(../image/screen\ insight1.png);
@@ -1241,12 +1111,10 @@ input{
     height: 5vh;
     margin-top: 20px;
     margin-bottom: 10px;
-
 }
 .center{
     padding: 10px;
     margin: 20px 2% 0 2%;
-
 }
 .left{
     width: 28%;
@@ -1254,14 +1122,12 @@ input{
 .right{
     padding:10px 0;
 }
-
 .fa-calendar-days{
     position: absolute;
     left: 10px;
     font-size: larger;
     top: 9px;
     color: #6C63FF;
-
 }
 .cal{
     padding-left: 20px;
@@ -1272,7 +1138,6 @@ input{
     top: 9px;
     font-size: larger;
     color: #6C63FF;
-
 }
 .comm{
     padding-left: 15px;
@@ -1287,7 +1152,6 @@ input{
     margin-left: 5px;
     margin-top: 10px;
     color: #6C63FF;
-
 }
 .fa-chart-line{
      margin-left: 5px;
@@ -1333,7 +1197,6 @@ input{
     box-shadow: 0 10px 25px rgba(108, 99, 255, 0.15);
     border-radius: 15px;
     z-index:0;
-    
 }
 .insight-item:hover::after{
     width: 100%;
@@ -1343,16 +1206,6 @@ input{
 .insight-item:hover{
     border: 1px solid #6C63FF;
 }
-
-
-
-
-
-
-
-
-
-
 
 .end{
     width: 100%;
@@ -1400,46 +1253,3 @@ input{
     text-transform: uppercase;
     font-size: small;
 }
-
-
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
- 
-
- 
-
-
-
-
-
-
-
