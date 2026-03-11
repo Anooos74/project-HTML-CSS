@@ -1,508 +1,383 @@
 <html>
     <head>
-        <title>Project HTML&CSS</title>
+        <title>AI & Data Solutions Company</title>
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="css/all.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     </head>
     <body>
-         <div class="header">
-            <i class="fa-solid fa-house" style="color: #ffffff;"></i>
-            <input type="text">
-            <i class="fa-solid fa-magnifying-glass"></i>
-             <ul class="list">
-                <li><a href="#">Contact Us</a></li>
-                <li class="dropdown">
-                    <a href="#" class="blog-btn">Blog</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#" class="drop-a">Latest Posts</a></li>
-                        <li><a href="#" class="drop-a">Tech News</a></li>
-                        <li><a href="#" class="drop-a">Tutorials</a></li>
-                    </ul>    
-                </li>
-                <li><a href="#" >Team</a></li>
-                <li><a href="#" >Pricing</a></li>
-                <li><a href="#" >Services</a></li>
-                <li><a href="#" >Portfolio</a></li>
-                <li><a href="#" >About</a></li>
-                <li><a href="#">Home</a></li>      
-             </ul>
-        </div> 
-        <div class="home">
-             <div class="home-overlay">
-                 <div class="home-content">
-                    <h1>INNOVATIVE SOFTWARE SOLUTIONS</h1>
-                    <p>Empowering businesses with modern,
-                             high-quality digital products crafted using the latest <br>technologies and design trends.</p>
-                    <button class="home-btn1">Learn More!</button>
-                    <button class="home-btn2">Get Started!</button>
+        <header class=" shadow-sm fixed top-0 left-0 w-full z-50 bg-white/70 backdrop-blur-md ">
+            <nav class=" px-28 py-3 flex items-center justify-between h-16">
+                
+                <div class="flex items-center">
+                    <img class="w-56 h-10 cursor-text" src="image/logo.png" alt="logo">
+                    <span class="bg-blue-100 text-blue-600 text-sm px-4 py-1 rounded-full mb-2">
+                        AI Solutions
+                    </span>
                 </div>
-             </div>
-        </div>
-        <div class="fully">
-            <div class="fully-title">
-                <h2>Welcome To Techverse </h2>
-            </div>
-            <div class="fully-line"></div>
-        <div class="fully-content">
-            <div class="parent">
-           <div class="fully-d1 fully-com">
-                <i class="fa-solid fa-gear"></i>
-                <h2>Fully Customizable</h2>
-                <p>Build and optimize your software with flexible, scalable tech solutions that fit your business</p>
-                <button>Read More</button>
-            </div>
-            <div class="fully-d2 fully-com">
-                <i class="fa-solid fa-robot" ></i>
-                <h2>Smart Automation</h2>
-                <p>Enhance productivity with advanced AI-powered tools designed to streamline your workflow.</p>
-                <button>Read More</button>
-            </div>
-            <div class="fully-d3 fully-com">
-                <i class="fa-solid fa-computer" style="color: #4fa8ff;"></i>
-                <h2>Cross-Platform Support</h2>
-                <p>Develop powerful apps that run smoothly on web, mobile, and desktop with modern technologies</p>
-                <button>Read More</button>
-            </div>
-            </div>
-        </div>    
-        </div>
-        <div class="projects">
-            <h2 class="project-title">Featured Projects</h2>
-            <div class="project-underline"></div>
-            <div class="project-content-top">
-                <div class="project-content p1">
-                <div class="project-content-overlay">
-                    <div class="project-content-overlay-top">
-                        <h3>AI Automation Dashboard</h3>
-                        <p>A powerful dashboard that automates business workflows using AI-driven tools.</p>
-                    </div>
-                    <div class="project-content-overlay-bottom">
-                        <i class="fa-regular fa-heart"></i>
-                        <i class="fa-regular fa-eye"></i>
-                    </div>
+                <ul class=" hidden md:flex gap-8 text-gray-700 font-medium ">
+                    <li class="hover:text-blue-600 cursor-pointer transition">Home</li>
+                    <li class="hover:text-blue-600 cursor-pointer transition">Services</li>
+                    <li class="hover:text-blue-600 cursor-pointer transition">Projects</li>
+                    <li class="hover:text-blue-600 cursor-pointer transition">Name</li>
+                    <li class="hover:text-blue-600 cursor-pointer transition">Contact</li>
+                </ul>
+                <div class="hidden md:block">
+                    <button class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition">
+                        Get Consultation
+                    </button>
                 </div>
-                </div>
-                <div class="project-content p2">                
-                <div class="project-content-overlay">
-                    <div class="project-content-overlay-top">
-                        <h3>Cloud Management</h3>
-                        <p>A cloud-based system that helps teams deploy, monitor, and scale applications easily.</p>
-                    </div>
-                    <div class="project-content-overlay-bottom">
-                        <i class="fa-regular fa-heart"></i>
-                        <i class="fa-regular fa-eye"></i>
-                    </div>
-                </div>
-                </div>
-                <div class="project-content p3"> 
-                <div class="project-content-overlay">
-                    <div class="project-content-overlay-top">
-                        <h3>Cybersecurity</h3>
-                        <p>Real-time threat detection system with automated incident<br> response.</p>
-                    </div>
-                    <div class="project-content-overlay-bottom">
-                        <i class="fa-regular fa-heart"></i>
-                        <i class="fa-regular fa-eye"></i>
-                    </div>
-                </div>
-                </div>
-                </div>
-                <div class="project-content-bottom">
-                <div class="project-content p4">
-                <div class="project-content-overlay">
-                    <div class="project-content-overlay-top">
-                        <h3>Mobile Banking App</h3>
-                        <p>A secure mobile bank application with modern UI and fast transactions.</p>
-                    </div>
-                    <div class="project-content-overlay-bottom">
-                        <i class="fa-regular fa-heart"></i>
-                        <i class="fa-regular fa-eye"></i>
-                    </div>
-                </div>
-                </div>
-                <div class="project-content p5">               
-                <div class="project-content-overlay">
-                    <div class="project-content-overlay-top">
-                        <h3>E-Commerce Platform</h3>
-                        <p>Complete online store system with advanced analytics and smart recommendations.</p>
-                    </div>
-                    <div class="project-content-overlay-bottom">
-                        <i class="fa-regular fa-heart"></i>
-                        <i class="fa-regular fa-eye"></i>
-                    </div>
-                </div>
-                </div>
-                <div class="project-content p6">             
-                <div class="project-content-overlay">
-                    <div class="project-content-overlay-top">
-                        <h3>Data Visualization System</h3>
-                        <p>An interactive platform to visualize complex datasets in clear<br> charts & dashboards.</p>
-                    </div>
-                    <div class="project-content-overlay-bottom">
-                        <i class="fa-regular fa-heart"></i>
-                        <i class="fa-regular fa-eye"></i>
-                    </div>
-                </div>
-                </div>
-            </div>
-        </div>
-        <div class="offer">
-            <h2 class="offer-title">Our Services</h2>
-            <div class="offer-underline"></div>
-            <div class="offer-content">
-                <div class="offer-content-top">
-                    <div class="offer-content-com d1">
-                        <div class="offer-icon">
-                            <i class="fa-solid fa-robot"></i>                            
-                        </div>
-                        <div class="offer-content-com-title">
-                        <h3>AI-Powered & Solutions</h3>
-                        <p>
-                            Deliver intelligent systems powered by cutting-edge AI to automate workflows
-                            , enhance decision-making.
-                        </p>
-                        </div>
-                    </div>
-                    <div class="offer-content-com d2">
-                        <div class="offer-icon d2">
-                            <i class="fa-solid fa-chart-simple"></i>
-                        </div>  
-                        <div class="offer-content-com-title title-d2">
-                        <h3>Custom Software Development</h3>
-                        <p>
-                            Build high-quality, scalable,
-                            and secure applications tailored to your business needs using modern technologies.
-                        </p>
-                        </div>  
-                    </div>
-                    <div class="offer-content-com d3">
-                        <div class="offer-icon">
-                            <i class="fa-solid fa-user-shield"></i>
-                        </div>                      
-                        <div class="offer-content-com-title">
-                        <h3>Cloud & DevOps Integration</h3>
-                        <p>
-                            Streamline your infrastructure with seamless cloud deployment, CI/CD pipelines, and efficient DevOps practices.
-                        </p>
-                        </div>
-                    </div>
-                </div>
-                <div class="offer-content-bottom">
-                    <div class="offer-content-com d4">
-                        <div class="offer-icon">
-                            <i class="fa-solid fa-cloud-arrow-up"></i>
-                        </div>                       
-                        <div class="offer-content-com-title">
-                        <h3>Smart Automation Tools</h3>
-                        <p>
-                            Automate repetitive tasks with advanced AI-driven tools designed to save time and optimize operations.
-                        </p>
-                        </div>
-                    </div>
-                    <div class="offer-content-com d5">
-                        <div class="offer-icon d5">
-                            <i class="fa-solid fa-lightbulb"></i>
-                        </div>                       
-                        <div class="offer-content-com-title title-d5">
-                        <h3>Cybersecurity & Data Protection</h3>
-                        <p>
-                            Keep your systems secure with modern security solutions, threat detection, and robust data protection.
-                        </p>
-                        </div>                      
-                    </div>
-                    <div class="offer-content-com d6">
-                        <div class="offer-icon">
-                            <i class="fa-solid fa-code"></i>
-                        </div>                      
-                        <div class="offer-content-com-title">
-                        <h3>Data Analytics & Dashboards</h3>
-                        <p>
-                            Turn raw data into meaningful insights with customized dashboards and real-time analytics.
-                        </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="us">
-            <div class="us-parent">
-                <div class="us-parent-content">
-                    <h2>Why Choose Us</h2>
-                    <div class="us-parent-content-underline"></div>
-                    <p>We combine technology, creativity, and strategy to deliver intelligent digital solutions that drive real.</p>
-                    <div class="us-parent-content-container">
-                        <i class="fa-solid fa-check"></i>
-                        <p>We develop smart digital solutions that combine artificial.</p>
-                    </div>
-                    <div class="us-parent-content-container">
-                        <i class="fa-solid fa-check"></i>
-                        <p>Our systems are built with a strong focus on security.</p>
-                    </div>
-                    <div class="us-parent-content-container">
-                        <i class="fa-solid fa-check"></i>
-                        <p>We follow clean code principles and modern development.</p>
-                    </div>
-                    <div class="us-parent-content-container">
-                        <i class="fa-solid fa-check"></i>
-                        <p>We believe in continuous improvement, providing ongoing.</p>
-                    </div>
-                </div>
-                <div class="us-parent-img">
-                    <div class="us-parent-img-top">
-                    </div>
-                    <div class="us-parent-img-bottom">
-                        <div class="us-parent-img-bottom-auto">
-                        <div class="us-parent-img-bottom-circle c1"></div>
-                        <div class="us-parent-img-bottom-circle c2"></div>
-                        <div class="us-parent-img-bottom-circle c2"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div> 
-        <div class="container">
-            <div class="state">
-            <div class="overlay-state">
-                <div class="state-parent">
-                    <div class="state-com d1">
-                        <div class="icon">
-                        <i class="fa-solid fa-circle-user"></i>
-                        </div>
-                        <div class="state-com-title">
-                        <h3>+451k</h3>
-                        <p>Clients Served</p>
-                        </div>
-                    </div>
-                     <div class="state-com d2">
-                        <div class="icon">
-                        <i class="fa-solid fa-diagram-project"></i>
-                        </div>
-                         <div class="state-com-title">
-                        <h3>320</h3>
-                        <p>Projects Delivered</p>
-                        </div>
-                    </div>
-                     <div class="state-com d3">
-                        <div class="icon">
-                        <i class="fa-solid fa-robot"></i>
-                        </div>
-                        <div class="state-com-title">
-                        <h3>85</h3>
-                        <p>AI Models Trained</p>
-                        </div>                     
-                    </div>
-                     <div class="state-com d4">
-                        <div class="icon">
-                        <i class="fa-solid fa-award"></i>
-                        </div>
-                        <div class="state-com-title">
-                        <h3>12</h3>
-                        <p>Awards & Recognitions</p>
-                        </div>                      
-                    </div>
-                </div>
-            </div>
-            </div>
-        </div>
-        <div class="table">
-            <h2>Pricing Plans</h2>
-            <div class="table-underline"></div>
-            <div class="table-content">
-                <div class="table-content-com d1">
-                    <p class="p-title">Starter Plan</p>
-                    <div class="table-content-com-circle">
-                        <p class="table-content-com-circle-p1 p">$299</p>
-                        <p class="table-content-com-circle-p1 d">/ project</p>
-                    </div>
-                    <p class="com">Custom website or landing page</p>
-                    <p class="com">Responsive & modern UI</p>
-                    <p class="com">Basic performance optimization</p>
-                    <button>Get Started</button>
-                </div>
-                <div class="table-content-com d2">
-                    <p class="p-title">Professional Plan</p>
-                    <div class="table-content-com-circle">
-                        <p class="table-content-com-circle-p1 p">$699</p>
-                        <p class="table-content-com-circle-p1 d">/ project</p>
-                    </div>
-                    <p class="com">Full web application</p>
-                    <p class="com">AI-powered features integration</p>
-                    <p class="com">Secure & scalable architecture</p>
-                    <button>Choose Plan</button>
-                </div>
-                <div class="table-content-com d3">
-                    <p class="p-title">Enterprise Plan</p>
-                    <div class="table-content-com-circle">
-                        <p class="table-content-com-circle-p1 p">$999</p>
-                        <p class="table-content-com-circle-p1 d">/ project</p>
-                    </div>
-                    <p class="com">Advanced AI & automation systems</p>
-                    <p class="com">Cloud deployment & DevOps setup</p>
-                    <p class="com">Ongoing support & maintenance</p>
-                    <button>Contact Us</button>
-                </div>
-            </div>
-        </div>
-        <div class="jop">
-            <div class="jop-contain">
-            <div class="jop-d1 jop-com">
-                <div class="jop-d1-circle jop-com-circle">
-                </div>
-                <div class="jop-d1-content jop-com-content">
-                  <h2>Omar Hassan</h2>
-                  <h3>AI Engineer</h3>
-                </div>
-                <p>Specialized in building intelligent systems, machine learning models,
-                    data-driven solutions that help businesses scale efficiently.</p>
-            </div>
-            <div class="jop-d2 jop-com">
-                <div class="jop-d2-circle jop-com-circle">
-                </div>
-                <div class="jop-d2-content jop-com-content">
-                  <h2>Mariam Adel</h2>
-                  <h3>Software Architect</h3>
-                </div>
-                <p>Designing scalable, secure, and high-performance software systems a
-                    strong focus on clean architecture and modern technologies.</p>
-            </div>
-            </div>
-        </div>
-        <div class="team">
-            <div class="team-title">
-                <h2>Our Team</h2>
-                <div class="team-underline"></div>
-            </div>
-            <div class="team-container">
-                <div class="team-parent">
-                    <div class="team-item d-left">
-                        <div class="team-item-img img1">                        
-                            <div class="team-item-img-overlay">
-                                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-                                <a href="#"><i class="fa-brands fa-github"></i></a>
-                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                            </div>
-                        </div>
-                        <div class="team-info">
-                            <h3>James Wilson</h3>
-                            <p>UI / UX Designer</p>
-                        </div>    
-                    </div>
-                    <div class="team-item d-center">
-                        <div class="team-item-img img2">                          
-                            <div class="team-item-img-overlay">
-                                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-                                <a href="#"><i class="fa-brands fa-github"></i></a>
-                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                            </div>
-                        </div>
-                        <div class="team-info">
-                            <h3>Michael Lee</h3>
-                            <p>Full-Stack Developer</p>
-                        </div>    
-                    </div>
-                    <div class="team-item d-right">
-                        <div class="team-item-img img3">                           
-                            <div class="team-item-img-overlay">
-                                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-                                <a href="#"><i class="fa-brands fa-github"></i></a>
-                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                            </div>
-                        </div>
-                        <div class="team-info">
-                            <h3>Sarah Thompson</h3>
-                            <p>Digital Marketing Specialist</p>
-                        </div>    
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="insight">
-            <div class="insight-title">
-                <h2>Latest Insights</h2>
-                <div class="insight-underline"></div>
-            </div>
-            <div class="insight-container">
-                <div class="insight-parent">
-                    <div class="insight-item item-left">
-                        <div class="insight-item-img img4"></div>
-                        <div class="insight-item-detil left">
-                            <i class="fa-solid fa-layer-group"></i>
-                            <span>Product Design</span>
-                        </div>
-                        <div class="insight-item-detil center">
-                            <i class="fa-regular fa-calendar-days"></i>
-                            <span class="cal">Dec 2025</span>
-                        </div>
-                        <div class="insight-item-detil right">
-                            <i class="fa-regular fa-comment-dots"></i>
-                            <span class="comm">5 Comments</span>
-                        </div>                      
-                        <h3>Product Design Process</h3>
-                        <p>
-                           We design user-centered digital products with a strong focus on usability, clarity,
-                           and modern UI principles that enhance user experience.
-                        </p>
-                        <button>read more</button>
-                    </div>
-                    <div class="insight-item item-center">
-                        <div class="insight-item-img img5"></div>
+                <div class="md:hidden text-3xl cursor-pointer">
+                    ☰
+                </div>               
+            </nav>
+        </header>
 
-                        <div class="insight-item-detil left">
-                            <i class="fa-solid fa-laptop-code"></i>
-                            <span class="develop">Develop</span>
-                        </div>
-                        <div class="insight-item-detil center">
-                            <i class="fa-regular fa-calendar-days"></i>
-                            <span class="cal">Dec 2025</span>
-                        </div>
-                        <div class="insight-item-detil right">
-                            <i class="fa-regular fa-comment-dots"></i>
-                            <span class="comm">7 Comments</span>
-                        </div>
-                        <h3>Development Best Practices</h3>
-                        <p>
-                          Our development workflow follows clean code standards, scalable architecture, 
-                          and performance-driven solutions for long-term success.
-                        </p>
-                        <button>read more</button>
-                    </div>
-                    <div class="insight-item item-right">
-                        <div class="insight-item-img img6"></div>
+        <main class="min-h-screen py-16 lg:py-24 bg-gradient-to-r from-indigo-50 via-blue-50 to-purple-50 ">
+            <div class="absolute top-0 left-0 w-72 h-72 bg-purple-300 rounded-full blur-3xl opacity-30"></div>
+            <div class="absolute bottom-0 right-0 w-72 h-72 bg-blue-300 rounded-full blur-3xl opacity-30"></div>
+            <div class="px-28 grid grid-cols-1 md:grid-cols-2 gap-10 items-center py-12">
+                <div>
+                    <h1 class="text-3xl md:text-4xl lg:text-7xl font-bold text-gray-900 leading-tight">
+                        Unlock the Power of 
+                        <span class="text-blue-600">AI</span>
+                        for Your Business
+                    </h1>
+                    <p class="mt-8 text-gray-600 text-base md:text-lg lg:text-2xl">
+                        We build intelligent systems that transform your data into powerful insights and automation.
+                    </p>
 
-                        <div class="insight-item-detil left">
-                            <i class="fa-solid fa-chart-line"></i>
-                            <span>Digital Growth</span>
+                    <div class="flex flex-col sm:flex-row gap-4 mt-6 text-gray-700">
+                        <div class="flex items-center gap-2">
+                        ✔ <span>AI Solutions</span>
                         </div>
-                        <div class="insight-item-detil center">
-                            <i class="fa-regular fa-calendar-days"></i>
-                            <span class="cal">Dec 2025</span>
+
+                        <div class="flex items-center gap-2">
+                        ✔ <span>500+ Projects</span>
                         </div>
-                        <div class="insight-item-detil right">
-                            <i class="fa-regular fa-comment-dots"></i>
-                            <span class="comm">9 Comments</span>
+
+                        <div class="flex items-center gap-2">
+                        ✔ <span>Expert Team</span>
                         </div>
-                        <h3>Digital Growth Strategies</h3>
-                        <p>
-                          We help businesses grow through data-driven marketing strategies,
-                          brand positioning, and smart digital transformation plans.
+
+                    </div>
+                    <div class="flex gap-4 mt-8 flex-wrap">
+                        <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+                        Start Your AI Journey
+                        </button>
+                        <button class="border px-6 py-3 rounded-lg hover:bg-gray-100 transition">
+                        ▶ Watch Demo
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="image/hero.png" class="w-full hidden md:block rounded-3xl">
+                    <div class="absolute bottom-[-32] left-[-32] bg-white shadow-xl rounded-2xl p-4 hidden md:block">
+                        <img src="image/hero sm.png " class="w-36 sm-16 md-24 hidden md:block">
+                    </div>
+                </div>
+                
+            </div>
+        </main> 
+        
+        <section class="py-20 bg-gray-50">
+
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">
+                    Our Digital Services
+                    </h2>
+                    <p class="text-gray-500 max-w-2xl mx-auto text-lg">
+                    We help businesses grow online with modern marketing and development solutions.
+                    </p>
+                    <div class="w-24 h-1 bg-blue-500 mx-auto mt-4 rounded"></div>
+                </div>
+
+                <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+                    <div class="group bg-white p-8 rounded-2xl border hover:border-blue-500 hover:shadow-xl transition hover:-translate-y-2 duration-300">
+                        <div class="w-14 h-14 flex items-center justify-center rounded-xl bg-blue-100 group-hover:bg-blue-400 text-blue-600 text-2xl mb-6">
+                            📈
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">
+                            SEO Optimization
+                        </h3>
+                        <p class="text-gray-500 mb-6">
+                            Improve your search rankings and drive organic traffic to your website.
                         </p>
-                        <button>read more</button>
-                    </div>                      
+                        <ul class="space-y-2 text-gray-600 text-sm">
+                            <li>✔ Keyword Research</li>
+                            <li>✔ Content Strategy</li>
+                            <li>✔ Backlink Building</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white group p-8 rounded-2xl border  hover:border-purple-500 hover:shadow-xl transition hover:-translate-y-2 duration-300">
+                        <div class="w-14 h-14 flex items-center justify-center rounded-xl bg-purple-100 group-hover:bg-purple-400 text-purple-600 text-2xl mb-6">
+                            📱
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">
+                            Social Media Marketing
+                        </h3>
+                        <p class="text-gray-500 mb-6">
+                            Build your brand presence across major social media platforms.
+                        </p>
+                        <ul class="space-y-2 text-gray-600 text-sm">
+                            <li>✔ Targeted Ads</li>
+                            <li>✔ Audience Growth</li>
+                            <li>✔ Performance Analytics</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-8 group rounded-2xl border  hover:border-green-500 hover:shadow-xl transition hover:-translate-y-2 duration-300">
+                        <div class="w-14 h-14 flex items-center justify-center rounded-xl bg-green-100 group-hover:bg-green-300 text-green-600 text-2xl mb-6">
+                            💻
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">
+                            Web Development
+                        </h3>
+                        <p class="text-gray-500 mb-6">
+                            Create fast and responsive websites optimized for all devices.
+                        </p>
+                        <ul class="space-y-2 text-gray-600 text-sm">
+                            <li>✔ Responsive Design</li>
+                            <li>✔ Fast Performance</li>
+                            <li>✔ Easy Management</li>
+                        </ul>
+                    </div>
+
                 </div>
             </div>
-        </div>
-        <div class="end">
-            <div class="end-img"></div>
-            <div class="end-icon">
-                <div class="end-icon-com"><i class="fa-brands fa-facebook-f"></i></div>
-                <div class="end-icon-com"><i class="fa-brands fa-twitter"></i></div>
-                <div class="end-icon-com"><i class="fa-brands fa-youtube"></i></div>
-                <div class="end-icon-com"><i class="fa-brands fa-linkedin-in"></i></div>
-                <div class="end-icon-com"><i class="fa-brands fa-instagram"></i></div>
+        </section>
+
+        <section class="py-20 bg-gradient-to-r from-blue-500 to-purple-600 text-white relative overflow-hidden">
+            <div class="absolute -top-36 -left-36 w-72 h-72 bg-white opacity-10 rounded-full"></div>
+            <div class="absolute -bottom-36 -right-36 w-72 h-72 bg-white opacity-10 rounded-full"></div>
+            <div class="px-6 max-w-7xl mx-auto">
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10 text-center">
+                    <div>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-3">+500</h2>
+                        <p class="text-blue-100 text-sm md:text-base font-medium tracking-wide">Happy Clients</p>
+                    </div>
+                    <div>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-3">+1200</h2>
+                        <p class="text-blue-100 text-sm md:text-base font-medium tracking-wide">Projects Finished</p>
+                    </div>
+                    <div>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-3">+75</h2>
+                        <p class="text-blue-100 text-sm md:text-base font-medium tracking-wide">Expert Team</p>
+                    </div>
+                    <div class="md:col-start-2 lg:col-start-auto">
+                        <h2 class="text-4xl md:text-5xl font-bold mb-3">+12</h2>
+                        <p class="text-blue-100 text-sm md:text-base font-medium tracking-wide">Years Experience</p>
+                    </div>
+
+                </div>
             </div>
-            <div class="end-title">
-                <p>© 2025 . All Rights Reserved — Tech & AI Solutions</p>
+        </section>
+
+        <section class="py-20 bg-gray-50 min-h-screen flex items-center">
+            <div class="max-w-7xl mx-auto px-6">
+
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">
+                        Our AI Experts
+                    </h2>
+                    <p class="text-gray-500 max-w-2xl mx-auto text-lg">
+                        Meet the talented team building intelligent AI solutions and data-driven products.
+                    </p>
+                </div>
+
+                <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-4 ">
+
+                    <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden hover:-translate-y-2 duration-300 group">
+                        <div class="h-56 flex items-center justify-center bg-gradient-to-r from-blue-500 to-indigo-600 relative group-hover:from-blue-700 group-hover:to-indigo-800 ">
+                            <span class="text-white text-6xl">👨‍💻</span>
+                            <div class="absolute flex gap-3 opacity-0 group-hover:opacity-100 transition">
+                                <div class="w-9 h-9 bg-white rounded-full flex items-center justify-center text-blue-600 cursor-pointer hover:scale-110 duration-200">
+                                <i class="fa-brands fa-facebook-f"></i>
+                                </div>
+                                <div class="w-9 h-9 bg-white rounded-full flex items-center justify-center text-blue-600 cursor-pointer hover:scale-110 duration-200">
+                                <i class="fa-brands fa-twitter"></i>
+                                </div>
+                                <div class="w-9 h-9 bg-white rounded-full flex items-center justify-center text-blue-600 cursor-pointer hover:scale-110 duration-200">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 text-center">
+                            <h3 class="text-xl font-semibold">Ahmed Hassan</h3>
+                            <p class="text-indigo-600 mb-2">AI Engineer</p>
+                            <p class="text-gray-500 text-sm">
+                                Specialist in machine learning and AI model development.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden hover:-translate-y-2 duration-300 group">
+                        <div class="h-56 flex items-center justify-center bg-gradient-to-r from-purple-500 to-pink-500 group-hover:from-purple-700 group-hover:to-pink-700">
+                            <span class="text-white text-6xl">👩‍💻</span>
+                            <div class="absolute flex gap-3 opacity-0 group-hover:opacity-100 transition">
+                                <div class="w-9 h-9 bg-white rounded-full flex items-center justify-center text-purple-600 cursor-pointer hover:scale-110 duration-200">
+                                <i class="fa-brands fa-facebook-f"></i>
+                                </div>
+                                <div class="w-9 h-9 bg-white rounded-full flex items-center justify-center text-purple-600 cursor-pointer hover:scale-110 duration-200">
+                                <i class="fa-brands fa-twitter"></i>
+                                </div>
+                                <div class="w-9 h-9 bg-white rounded-full flex items-center justify-center text-purple-600 cursor-pointer hover:scale-110 duration-200">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 text-center">
+                            <h3 class="text-xl font-semibold">Sara Ahmed</h3>
+                            <p class="text-purple-600 mb-2">Data Scientist</p>
+                            <p class="text-gray-500 text-sm">
+                                Analyzes complex datasets to extract valuable insights.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden hover:-translate-y-2 duration-300 group">
+                        <div class="h-56 flex items-center justify-center bg-gradient-to-r from-green-400 to-teal-500 group-hover:from-green-700 group-hover:to-teal-700">
+                            <span class="text-white text-6xl">🧑‍💻</span>
+                            <div class="absolute flex gap-3 opacity-0 group-hover:opacity-100 transition">
+                                <div class="w-9 h-9 bg-white rounded-full flex items-center justify-center text-green-600 cursor-pointer hover:scale-110 duration-200">
+                                <i class="fa-brands fa-facebook-f"></i>
+                                </div>
+                                <div class="w-9 h-9 bg-white rounded-full flex items-center justify-center text-green-600 cursor-pointer hover:scale-110 duration-200">
+                                <i class="fa-brands fa-twitter"></i>
+                                </div>
+                                <div class="w-9 h-9 bg-white rounded-full flex items-center justify-center text-green-600 cursor-pointer hover:scale-110 duration-200">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 text-center">
+                            <h3 class="text-xl font-semibold">Mohamed Samy</h3>
+                            <p class="text-green-600 mb-2">ML Engineer</p>
+                            <p class="text-gray-500 text-sm">
+                                Builds and deploys scalable machine learning systems.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden hover:-translate-y-2 duration-300 group">
+                        <div class="h-56 flex items-center justify-center bg-gradient-to-r from-yellow-400 to-orange-500 group-hover:from-yellow-700 group-hover:to-orange-700">
+                            <span class="text-white text-6xl">👩‍🔬</span>
+                            <div class="absolute flex gap-3 opacity-0 group-hover:opacity-100 transition">
+                                <div class="w-9 h-9 bg-white rounded-full flex items-center justify-center text-yellow-600 cursor-pointer hover:scale-110 duration-200">
+                                <i class="fa-brands fa-facebook-f"></i>
+                                </div>
+                                <div class="w-9 h-9 bg-white rounded-full flex items-center justify-center text-yellow-600 cursor-pointer hover:scale-110 duration-200">
+                                <i class="fa-brands fa-twitter"></i>
+                                </div>
+                                <div class="w-9 h-9 bg-white rounded-full flex items-center justify-center text-yellow-600 cursor-pointer hover:scale-110 duration-200">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 text-center">
+                            <h3 class="text-xl font-semibold">Noura Khaled</h3>
+                            <p class="text-orange-500 mb-2">AI Researcher</p>
+                            <p class="text-gray-500 text-sm">
+                                Focuses on deep learning and AI research innovations.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
             </div>
-        </div>
+        </section>
+
+
+        <footer class="bg-[#0B1220] pt-20 text-white">
+            <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12">
+
+                <div class="bg-[#1A2435] p-10 rounded-2xl shadow-lg">
+                    <h2 class="text-2xl font-semibold mb-8">Contact Us</h2>
+                    <form class="space-y-6">
+                        <input
+                            type="text"
+                            placeholder="Full Name"
+                            class="w-full bg-[#2A3446] p-4 rounded-lg outline-none focus:ring-2 focus:ring-blue-500"/>
+                        <input
+                            type="email"
+                            placeholder="Email Address"
+                            class="w-full bg-[#2A3446] p-4 rounded-lg outline-none focus:ring-2 focus:ring-blue-500" />
+                        <textarea rows="5" placeholder="Your Message..." class="w-full bg-[#2A3446] p-4 rounded-lg outline-none focus:ring-2 focus:ring-blue-500 placeholder-gray-400 placeholder:opacity-100"></textarea>
+                        <button
+                            class="w-full bg-gradient-to-r from-blue-500 to-indigo-600 py-4 rounded-lg font-medium hover:opacity-90 duration-300">
+                                Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <div class="flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-2xl font-semibold mb-8">Contact Information</h2>
+                        <div class="space-y-6">
+
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-blue-600/20 flex items-center justify-center rounded-lg">
+                                    📍
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">Address</p>
+                                    <p>Cairo, Egypt</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-blue-600/20 flex items-center justify-center rounded-lg">
+                                    📞
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">Phone</p>
+                                    <p>+20 123 456 7890</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-blue-600/20 flex items-center justify-center rounded-lg">
+                                    <i class="fa-solid fa-envelope text-blue-500"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">Email</p>
+                                    <p>ai@company.com</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="mt-10 h-40 flex items-center justify-center rounded-2xl gap-3 bg-gradient-to-r from-indigo-600 to-purple-700">
+                        <i class="fa-solid fa-map text-2xl opacity-60"></i>
+                        <p class="text-lg opacity-60">
+                            Site Map
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-20 py-8">
+                <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+                    <p class="text-gray-400 text-sm">
+                        © 2026 AI Solutions. All rights reserved.
+                    </p>
+                    <div class="flex gap-6 text-lg">
+                    <a href="#" class="hover:text-blue-400"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-blue-400"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="hover:text-blue-400"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="hover:text-blue-400"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </footer>       
     </body>
 </html>
